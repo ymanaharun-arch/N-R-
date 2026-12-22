@@ -1,0 +1,170 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #f5f3ee;
+  --bg-surface: #ffffff;
+  --bg-subtle: #ece8e0;
+  --bg-stage: #f0ede6;
+  --border-hairline: #ddd7cc;
+  --border-strong: #c9c1b2;
+  --text-primary: #182621;
+  --text-secondary: #4a5a53;
+  --text-muted: #687770;
+  --accent-emerald: #0f5c4a;
+  --accent-emerald-hover: #0b493b;
+  --accent-emerald-soft: #e3efe9;
+  --accent-gold: #a9823a;
+  --accent-gold-soft: #f4ecdb;
+  --danger: #a63a32;
+  --danger-soft: #f7e6e4;
+  --figure-front: #145242;
+  --figure-back: #0c352a;
+  --figure-skin: #d9be9d;
+  --figure-cap: #f4f0e7;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-arabic: 'Amiri', 'Traditional Arabic', serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --app-font-scale: 1;
+}
+
+.dark {
+  --bg-canvas: #0e1714;
+  --bg-surface: #15221e;
+  --bg-subtle: #1b2c26;
+  --bg-stage: #111d19;
+  --border-hairline: #263b33;
+  --border-strong: #355147;
+  --text-primary: #efece4;
+  --text-secondary: #b9c5be;
+  --text-muted: #8ea098;
+  --accent-emerald: #2ca887;
+  --accent-emerald-hover: #38be9a;
+  --accent-emerald-soft: #16332b;
+  --accent-gold: #d4ae60;
+  --accent-gold-soft: #2e281a;
+  --danger: #e27d75;
+  --danger-soft: #381e1c;
+  --figure-front: #3b9d82;
+  --figure-back: #256e5a;
+  --figure-skin: #e0c7a8;
+  --figure-cap: #f2eee6;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: calc(16px * var(--app-font-scale));
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-arabic {
+    font-family: var(--font-arabic);
+    direction: rtl;
+    unicode-bidi: isolate;
+    line-height: 2.05;
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom accessible timeline scrubber */
+input[type='range'].nura-scrubber {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  height: 28px;
+}
+
+input[type='range'].nura-scrubber:focus-visible {
+  outline: 2px solid var(--accent-emerald);
+  outline-offset: 2px;
+  border-radius: 999px;
+}
+
+input[type='range'].nura-scrubber::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--border-hairline);
+}
+
+input[type='range'].nura-scrubber::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: var(--accent-emerald);
+  border: 3px solid var(--bg-surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  margin-top: -7px;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type='range'].nura-scrubber::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type='range'].nura-scrubber::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--border-hairline);
+}
+
+input[type='range'].nura-scrubber::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: var(--accent-emerald);
+  border: 3px solid var(--bg-surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* Safe-area spacing helpers for iOS */
+.pb-safe-nav {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.page-main-padding {
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+}
+
+@media (min-width: 768px) {
+  .page-main-padding {
+    padding-bottom: 3rem;
+  }
+}
+
+/* Subtle Islamic geometric micro-tile strictly for stage ambiance */
+.nura-geo-pattern {
+  background-image: radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--accent-gold) 18%, transparent) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

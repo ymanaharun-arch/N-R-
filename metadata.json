@@ -1,0 +1,6 @@
+{
+  "name": "NÛRÂ — Gerçek Hareketli Namaz Animasyonları",
+  "description": "2D eklemli vektör animasyonlarla adım adım namaz hareketleri, namaz simülatörü, abdest rehberi, dua ezberleme ve dijital tesbih platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

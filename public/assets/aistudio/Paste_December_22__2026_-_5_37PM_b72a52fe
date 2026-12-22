@@ -1,0 +1,1154 @@
+
+Paste December 22, 2026 - 5:35PM
+# NÛRÂ — MASTER DEVELOPMENT PROMPT
+## KAPSAMLI İSLAMİ EĞİTİM, KUR'AN, İBADET VE YAŞAM PLATFORMU
+
+**Marka adı:** NÛRÂ (نور)  
+**Slogan:** Öğren • Keşfet • Yaşa  
+**Proje türü:** Kapsamlı İslami eğitim ve yaşam platformu  
+**Hedef:** Web, mobil ve PWA deneyimi  
+**Tasarım:** Premium, modern, özgün, kullanıcı dostu  
+**Dil:** Öncelikli Türkçe; gelecekte çoklu dil desteğine uygun mimari.
+
+---
+
+# BÖLÜM 1 — PROJENİN GENEL AMACI
+
+NÛRÂ'yı sıradan bir dini bilgi sitesi olarak değil, insanların İslam'ı öğrenebileceği, ibadetlerini doğru şekilde öğrenebileceği, Kur'an okuyabileceği, duaları ezberleyebileceği, dinî bilgilerini geliştirebileceği ve kişisel gelişimini takip edebileceği kapsamlı bir dijital platform olarak geliştir.
+
+Platform hem hiç namaz kılmayı bilmeyen bir başlangıç kullanıcısına hem de mevcut bilgilerini geliştirmek isteyen ileri seviyedeki kullanıcılara hitap etsin.
+
+Kullanıcı platforma girdiğinde bütün özellikler arasında kolayca gezinebilsin. Her özellik gerçekten çalışsın. Sadece tasarım olarak var olan, tıklandığında işlem yapmayan veya sahte içerik gösteren bölümler oluşturma.
+
+**Temel prensipler:**
+- Kullanıcı dostu kullanım.
+- Dinî içeriklerde doğruluk.
+- Güvenilir kaynaklar.
+- Modern ve özgün tasarım.
+- Gerçekten çalışan özellikler.
+- Mobil öncelikli geliştirme.
+- Performans ve erişilebilirlik.
+- Geliştirilebilir ve sürdürülebilir mimari.
+
+# BÖLÜM 2 — NAMAZ AKADEMİSİ
+
+NÛRÂ'nın en önemli bölümlerinden biri kapsamlı Namaz Akademisi olsun.
+
+Hiç namaz kılmayı bilmeyen bir kullanıcı sıfırdan başlayarak namazın nasıl kılındığını öğrenebilsin.
+
+## 2.1 Namaz öğrenme merkezi
+
+- Namazın anlamı ve önemi.
+- Namazın şartları.
+- Namazın farzları.
+- Namazın vacipleri ve sünnetleri.
+- Namaz öncesi hazırlık.
+- Namazda dikkat edilmesi gerekenler.
+- Namazı bozan durumlar.
+- Namazla ilgili sık sorulan sorular.
+
+## 2.2 Namaz çeşitleri
+
+Aşağıdaki namazları ayrı ayrı öğret:
+
+- Sabah namazı.
+- Öğle namazı.
+- İkindi namazı.
+- Akşam namazı.
+- Yatsı namazı.
+- Cuma namazı.
+- Bayram namazı.
+- Cenaze namazı.
+- Teravih namazı.
+- Teheccüd namazı.
+- Kuşluk namazı.
+- İstihare namazı.
+- Diğer nafile namazlar.
+
+Her namaz için rekât sayıları, kılınış sırası ve ilgili dualar güvenilir kaynaklardan doğrulansın. Farz, sünnet, vacip ve nafile ayrımları açıkça belirtilsin.
+
+## 2.3 Namazın adım adım öğretimi
+
+Kullanıcı seçtiği namazın bütün aşamalarını sırayla görebilsin.
+
+Her aşamada:
+- Hareketin adı.
+- Hareketin nasıl yapılacağı.
+- Görsel veya animasyon.
+- O aşamada okunacak dua veya zikir.
+- Arapça metin.
+- Türkçe harflerle okunuş.
+- Türkçe anlam.
+- Sesli dinleme.
+- Önceki ve sonraki adıma geçiş.
+- Eğitim ilerleme göstergesi.
+
+Kullanıcı istediği adımı tekrar inceleyebilsin.
+
+## 2.4 İnteraktif namaz simülatörü
+
+Kullanıcının namazın akışını adım adım takip edebileceği bir eğitim simülatörü oluştur.
+
+- Hareketler sıralı şekilde gösterilsin.
+- Her hareketin açıklaması açılsın.
+- İlgili dua otomatik gösterilsin.
+- Kullanıcı hareketleri tekrar edebilsin.
+- Rekâtlar arasında doğru geçiş yapılsın.
+- Seçilen namaza göre eğitim akışı değişsin.
+- Hangi aşamada olunduğu açıkça görülsün.
+
+Bu özellik gerçek ibadetin yerine geçen bir sistem değil, öğretici bir simülasyon olsun.
+
+# BÖLÜM 3 — NAMAZ HAREKETLERİ, DUALAR VE SESLİ OKUNUŞ
+
+Bu bölümü ayrı ve kapsamlı bir eğitim sistemi olarak geliştir.
+
+## 3.1 Namaz hareketleri
+
+Aşağıdaki hareketlerin her birini ayrı ayrı öğret:
+
+1. Niyet ve namaza başlama.
+2. İftitah tekbiri.
+3. Kıyam ve kıraat.
+4. Rükû.
+5. Rükûdan doğrulma.
+6. Secde.
+7. İki secde arasındaki oturuş.
+8. İkinci secde.
+9. Sonraki rekâta geçiş.
+10. İlk oturuş.
+11. Son oturuş.
+12. Tahiyyat.
+13. Salli ve Barik duaları.
+14. Diğer gerekli dualar.
+15. Selam verme.
+
+Her hareket için:
+- Anlaşılır görsel veya animasyon.
+- Vücudun nasıl konumlandırılacağı.
+- Hareketin açıklaması.
+- İlgili dua veya zikir.
+- Arapça orijinal metin.
+- Türkçe okunuş.
+- Türkçe anlam.
+- Sesli okunuş butonu.
+- Yavaş ve normal dinleme.
+- Tekrar dinleme.
+- Önceki ve sonraki adım kontrolleri.
+
+## 3.2 Sesli dua sistemi
+
+Her duanın kendine ait ses dosyası bulunsun.
+
+Ses oynatıcıda:
+- Oynat.
+- Duraklat.
+- Devam et.
+- Baştan başlat.
+- Tekrar dinle.
+- Yavaş dinle.
+- Normal hızda dinle.
+- Destekleniyorsa belirli bölümü tekrar et.
+
+Ses çalarken Arapça metin takip edilebilsin.
+
+Ses dosyaları güvenilir okuyuculardan ve kullanım izni bulunan kaynaklardan alınsın. Eksik ses dosyası varsa sahte oynatıcı gösterme; açıkça mevcut olmadığını belirt.
+
+## 3.3 Dua öğrenme ve ezberleme
+
+- Kelime kelime öğrenme.
+- Arapça ve Türkçe okunuşu birlikte gösterme.
+- Sesli tekrar.
+- Metni gizleyerek ezberleme.
+- Eksik kelime tamamlama.
+- Ezberlenen duaları işaretleme.
+- Tekrar edilmesi gereken dualar.
+- Kişisel ezber listesi.
+- Ezber ilerlemesi.
+
+## 3.4 Telaffuz çalışma modu
+
+Kullanıcı duaların doğru telaffuzunu öğrenebilsin.
+
+- Doğru telaffuzu dinleme.
+- Yavaşlatılmış ses.
+- Kelime bazında tekrar.
+- Ses kaydı alabilme.
+- Kendi kaydını tekrar dinleyebilme.
+- Destekleniyorsa ses tanıma ile telaffuz çalışması.
+
+Ses tanıma kesin dinî doğruluk ölçümü olarak sunulmasın. Güvenilir olmayan bir değerlendirme sistemiyle kullanıcıya kesin doğru veya yanlış sonucu verilmesin.
+
+## 3.5 Dinî doğruluk
+
+Mezhepler arasındaki farklılıkları dikkate al.
+
+Bir uygulamayı bütün Müslümanlar için tek geçerli yöntem gibi sunma. Farklılıkları gerektiğinde açıkla. Dinî metinleri ve uygulamaları güvenilir kaynaklarla doğrula ve uzman kontrolünden geçir.
+
+# BÖLÜM 4 — ABDEST, GUSÜL VE TEMİZLİK AKADEMİSİ
+
+Kullanıcıların temizlik ve abdest konularını öğrenebileceği kapsamlı bölüm oluştur.
+
+- Abdestin nasıl alındığı.
+- Abdestin farzları.
+- Abdestin sünnetleri.
+- Abdesti bozan durumlar.
+- Gusül abdesti.
+- Guslün farzları.
+- Teyemmüm.
+- Teyemmümün uygulanışı.
+- Temizlik ve ibadetle ilgili temel bilgiler.
+
+Her uygulamayı görsellerle ve adım adım anlat.
+
+Arapça dua veya zikirler bulunuyorsa metin, okunuş ve anlamlarını ekle. Bir uygulamanın mezheplere göre farklılık gösterdiği yerleri belirt.
+
+# BÖLÜM 5 — KUR'AN-I KERİM MERKEZİ
+
+NÛRÂ içerisinde gelişmiş bir Kur'an okuma ve dinleme sistemi oluştur.
+
+## 5.1 Kur'an okuyucu
+
+- 114 surenin tamamı.
+- 30 cüz.
+- Arapça orijinal metin.
+- Güvenilir Türkçe mealler.
+- Sure ve ayet seçimi.
+- Ayet numaraları.
+- Sure açıklamaları.
+- Ayet arama.
+- Tam ekran okuma.
+- Son okunan ayeti kaydetme.
+- Yer imi ve favoriler.
+- Okuma geçmişi.
+
+## 5.2 Sesli Kur'an
+
+- Sureleri dinleme.
+- Ayet bazında dinleme.
+- Ayet tekrar etme.
+- Sureyi baştan sona oynatma.
+- Oynat ve duraklat.
+- Ses hızı ayarı.
+- Okuyucu seçimi.
+- Ses ile metnin senkronize takibi.
+- Kaldığı yerden devam etme.
+
+## 5.3 Kur'an kişisel kütüphanesi
+
+- Favori sureler.
+- Favori ayetler.
+- Kişisel notlar.
+- Okuma geçmişi.
+- Son okunan yer.
+- Okuma hedefleri.
+- Tamamlanan cüzler.
+- Arama ve filtreleme.
+
+## 5.4 Kur'an öğrenme
+
+- Harf tanıma.
+- Mahreç öğrenimi.
+- Tecvid kuralları.
+- Doğru telaffuz.
+- Örnek ses kayıtları.
+- Eğitim testleri.
+- Seviyeli öğrenme.
+
+Arapça metinler kesinlikle hatasız olmalı. Metin kaynağı, meal kaynağı ve ses lisansları kontrol edilmeli.
+
+# BÖLÜM 6 — TECVİD AKADEMİSİ
+
+Kur'an'ı doğru okumayı öğrenmek isteyenler için kapsamlı bir eğitim sistemi oluştur.
+
+- Arapça harflerin mahreçleri.
+- Harflerin sıfatları.
+- Med kuralları.
+- İdgam.
+- İhfa.
+- İzhar.
+- İklab.
+- Kalkale.
+- Diğer temel ve ileri tecvid kuralları.
+- Örnek ayetler.
+- Sesli anlatımlar.
+- Yavaş ve normal okuma.
+- Etkileşimli testler.
+- Seviye sistemi.
+- Öğrenme ilerlemesi.
+
+Her kural basit anlatımdan başlayarak örneklerle öğretilsin.
+
+# BÖLÜM 7 — DUA VE SURE KÜTÜPHANESİ
+
+Kapsamlı ve kategorilere ayrılmış dua kütüphanesi oluştur.
+
+Örnek içerikler:
+- Fatiha.
+- İhlas.
+- Felak.
+- Nas.
+- Kevser.
+- Sübhaneke.
+- Ettehiyyatü.
+- Salli ve Barik.
+- Rabbena Atina.
+- Rabbenağfirli.
+- Kunut duaları.
+- Salavatlar.
+- Sabah duaları.
+- Akşam duaları.
+- Günlük hayat duaları.
+- Yolculuk duaları.
+- Yemek duaları.
+- Uyku ve uyanma duaları.
+
+Her içerikte:
+- Arapça metin.
+- Türkçe okunuş.
+- Türkçe anlam.
+- Sesli okunuş.
+- Tekrar dinleme.
+- Favorilere ekleme.
+- Ezberleme modu.
+- Kaynak bilgisi.
+
+Kaynağı veya sıhhati belirsiz rivayetleri kesin bilgi gibi sunma.
+
+# BÖLÜM 8 — EZBERLEME AKADEMİSİ
+
+Kullanıcının sure ve duaları daha kolay öğrenebilmesi için gelişmiş ezber sistemi oluştur.
+
+- Kelime kelime ezber.
+- Ayet ayet ezber.
+- Sesli tekrar.
+- Metni gizleme.
+- Eksik kelime tamamlama.
+- Ezber kontrolü.
+- Kişisel ezber listesi.
+- Günlük ezber hedefi.
+- Tekrar takvimi.
+- Öğrenilen içerikleri işaretleme.
+- Ezber ilerleme raporu.
+
+# BÖLÜM 9 — NAMAZ VAKİTLERİ VE KIBLE
+
+## 9.1 Namaz vakitleri
+
+- Günlük namaz vakitleri.
+- Sonraki namaza geri sayım.
+- Şehir seçimi.
+- Konum izniyle şehir belirleme.
+- Vakit takvimi.
+- Aylık görünüm.
+- Bildirim tercihleri.
+- Hesaplama yöntemi seçimi.
+- Güvenilir veri kaynağı.
+
+Vakit hesaplama yöntemleri arasındaki farkları açıklayabilen bir yapı oluştur.
+
+## 9.2 Kıble bulucu
+
+- Konum izni.
+- Cihaz pusulası.
+- Kıble yönü göstergesi.
+- Pusula kalibrasyon açıklaması.
+- Cihaz sensörü desteklenmiyorsa alternatif yön bilgisi.
+- Konum izni olmadan çalışmayan özellikler için açıklama.
+
+Desteklenmeyen cihazlarda çalışıyormuş gibi davranma.
+
+# BÖLÜM 10 — HADİS MERKEZİ
+
+Güvenilir kaynaklara dayanan bir hadis kütüphanesi oluştur.
+
+- Hadis metni.
+- Türkçe anlam.
+- Kaynak kitap.
+- Hadis numarası mevcutsa numarası.
+- Sıhhat derecesi mevcutsa derecesi.
+- Konu kategorisi.
+- Arama.
+- Favorilere ekleme.
+- Günün hadisi.
+
+Hadisleri doğrulamadan ekleme. Kaynak ve sıhhat bilgilerini uydurma.
+
+# BÖLÜM 11 — İSLAM AKADEMİSİ
+
+İslam'ın temel konularını öğreten kapsamlı eğitim merkezi oluştur.
+
+Kategoriler:
+
+- İslam'ın şartları.
+- İmanın şartları.
+- İslam inanç esasları.
+- Peygamberlerin hayatları.
+- Hz. Muhammed'in hayatı.
+- Dört halife.
+- İslam tarihi.
+- İslam ahlakı.
+- Helal ve haram kavramları.
+- Ramazan.
+- Zekât.
+- Hac.
+- Umre.
+- İbadet bilinci.
+- Günlük hayatta İslami bilgiler.
+
+Her konu:
+- Açıklama.
+- Görsel.
+- Örnek.
+- İlgili kaynaklar.
+- Konu sonu testi.
+- Öğrenme ilerlemesi içersin.
+
+# BÖLÜM 12 — İSLAM TARİHİ ETKİLEŞİMLİ HARİTASI
+
+İslam tarihini harita üzerinden keşfetme sistemi oluştur.
+
+- Mekke.
+- Medine.
+- Kudüs.
+- Önemli tarihî şehirler.
+- Tarihî camiler.
+- İlim merkezleri.
+- Önemli tarihî olaylar.
+- Zaman çizelgesi.
+- Önemli şahsiyetlerin biyografileri.
+- Tarihî mekânların görselleri.
+
+Haritadaki bir noktaya dokunulduğunda o yerin tarihçesi, açıklaması ve ilgili görselleri açılsın.
+
+Tarihî bilgileri güvenilir kaynaklardan doğrula.
+
+# BÖLÜM 13 — ARAPÇA ÖĞRENME AKADEMİSİ
+
+Sıfırdan Arapça öğrenmek isteyenler için eğitim sistemi oluştur.
+
+- Arap alfabesi.
+- Harflerin yazılışları.
+- Harflerin telaffuzları.
+- Harf birleştirme.
+- Kelime okuma.
+- Temel kelime bilgisi.
+- Günlük ifadeler.
+- Kur'an Arapçasına giriş.
+- Sesli örnekler.
+- Etkileşimli alıştırmalar.
+- Testler.
+- Başlangıç, orta ve ileri seviyeler.
+
+# BÖLÜM 14 — İSLAM MİMARİSİ VE SANATLARI
+
+İslam medeniyetinin sanat ve mimari mirasını tanıtan bölüm oluştur.
+
+- Osmanlı mimarisi.
+- Selçuklu mimarisi.
+- Endülüs mimarisi.
+- Tarihî camiler.
+- Hat sanatı.
+- Tezhip.
+- Çini.
+- Geometrik desenler.
+- Tarihî eserler.
+- Eserlerin tarihçesi.
+- Görsel arşiv.
+
+Görsellerin kullanım haklarını kontrol et.
+
+# BÖLÜM 15 — YAPAY ZEKÂ DESTEKLİ İSLAMİ EĞİTİM ASİSTANI
+
+NÛRÂ içerisinde yapay zekâ destekli bir eğitim asistanı oluştur.
+
+Kullanıcı şu konularda soru sorabilsin:
+- Namaz.
+- Abdest.
+- Kur'an.
+- Dua.
+- Hadis.
+- İslam tarihi.
+- Tecvid.
+- Arapça.
+- Temel dinî bilgiler.
+
+Asistanın kuralları:
+
+- Cevapları güvenilir bilgi tabanına dayansın.
+- Ayetleri kaynaklarıyla göstersin.
+- Hadisleri kaynaklarıyla göstersin.
+- Olmayan ayet veya hadis üretmesin.
+- Kaynak uydurmasın.
+- Bilmediği konularda açıkça belirsizlik bildirsin.
+- Mezhep farklılıklarını gerektiğinde açıklasın.
+- Kesin fetva vermesin.
+- Karmaşık dinî meselelerde yetkin din âlimlerine danışılmasını önersin.
+- Kullanıcıya anlaşılır, sade ve saygılı bir dille cevap versin.
+
+AI yanıtlarında kullanılan kaynaklar mümkün olduğunca kullanıcı tarafından görüntülenebilsin.
+
+# BÖLÜM 16 — KİŞİSELLEŞTİRİLMİŞ ÖĞRENME SİSTEMİ
+
+Her kullanıcının seviyesine ve ilerlemesine göre kişisel öğrenme deneyimi sun.
+
+- İlk kullanımda seviye belirleme.
+- Kişisel öğrenme planı.
+- Günlük hedefler.
+- Haftalık hedefler.
+- Tamamlanan dersler.
+- Öğrenilen dualar.
+- Ezber ilerlemesi.
+- Tekrar edilmesi gereken konular.
+- Haftalık gelişim raporu.
+- Kaldığı yerden devam etme.
+- Kişiye uygun içerik önerileri.
+
+Kullanıcı kendi hedeflerini belirleyebilsin.
+
+# BÖLÜM 17 — ETKİLEŞİMLİ TESTLER VE EĞİTİCİ OYUNLAR
+
+Öğrenmeyi eğlenceli hâle getir.
+
+- İslam bilgisi testleri.
+- Kur'an bilgisi testleri.
+- Dua ezberleme oyunları.
+- Arapça harf tanıma.
+- Tecvid alıştırmaları.
+- Namaz sıralaması etkinlikleri.
+- Doğru-yanlış.
+- Çoktan seçmeli.
+- Eksik kelime tamamlama.
+- Seviyeye göre zorluk.
+- Sonuç ve gelişim raporu.
+
+Çocuklar için yaşa uygun, güvenli ve eğitici ayrı bir alan oluştur.
+
+Oyunlaştırma kullanıcıları ibadet konusunda yargılayan veya baskı altında hissettiren bir yapıya dönüşmesin.
+
+# BÖLÜM 18 — RAMAZAN MERKEZİ
+
+Ramazan ayına özel kapsamlı bölüm oluştur.
+
+- Ramazan takvimi.
+- Sahur ve iftar vakitleri.
+- Günlük dua.
+- Ramazan içerikleri.
+- Oruçla ilgili temel bilgiler.
+- Teravih namazı eğitimi.
+- Kadir Gecesi içerikleri.
+- Zekât ve fitre bilgilendirmeleri.
+- Kişisel Ramazan hedefleri.
+- Ramazan boyunca öğrenme ve ibadet takibi.
+
+Tarih ve vakit bilgileri güvenilir kaynaklardan alınsın.
+
+# BÖLÜM 19 — DİJİTAL TESBİH VE ZİKİR TAKİBİ
+
+Kullanıcıların zikirlerini takip edebileceği dijital tesbih geliştir.
+
+- Büyük dokunmatik sayaç.
+- Tek dokunuşla artırma.
+- Zikir seçimi.
+- Hedef belirleme.
+- Titreşim tercihi.
+- Sıfırlama onayı.
+- Kişisel zikir listesi.
+- Tamamlanan zikir geçmişi.
+- Günlük hedefler.
+- Kişisel istatistikler.
+
+Kullanıcı verileri hesabıyla güvenli şekilde senkronize edilsin.
+
+# BÖLÜM 20 — DİJİTAL İSLAMİ KÜTÜPHANE
+
+Kapsamlı bir dijital kütüphane oluştur.
+
+- İslami kitaplar.
+- Eğitim materyalleri.
+- Makaleler.
+- İslam tarihi kaynakları.
+- Tefsir kaynaklarına yönlendirmeler.
+- Kategoriler.
+- Arama.
+- Filtreleme.
+- Favorilere ekleme.
+- Okuma geçmişi.
+
+Telif haklarına uygun içerikler kullan. Kullanım izni olmayan kitapları izinsiz yayımlama.
+
+# BÖLÜM 21 — KİŞİSEL NOT DEFTERİ VE KULLANICI KÜTÜPHANESİ
+
+Kullanıcı kendi kişisel öğrenme alanına sahip olsun.
+
+- Not ekleme.
+- Not düzenleme.
+- Not silme.
+- Ayet kaydetme.
+- Dua kaydetme.
+- Koleksiyon oluşturma.
+- Kategorilere ayırma.
+- Arama.
+- Favoriler.
+- Hesaplar arası güvenli senkronizasyon.
+
+# BÖLÜM 22 — KULLANICI PANELİ
+
+Her kullanıcının kendisine özel bir paneli olsun.
+
+Panelde:
+- Profil bilgileri.
+- Öğrenme seviyesi.
+- Tamamlanan dersler.
+- Öğrenme ilerlemesi.
+- Ezberlenen dualar.
+- Kaydedilen sureler.
+- Favoriler.
+- Kişisel notlar.
+- Test sonuçları.
+- Öğrenme geçmişi.
+- Günlük ve haftalık hedefler.
+- Bildirim ayarları.
+
+Kullanıcı kendi verilerini yönetebilsin.
+
+# BÖLÜM 23 — ERİŞİLEBİLİRLİK VE KULLANIM KOLAYLIĞI
+
+Platform herkes tarafından kolayca kullanılabilsin.
+
+- Yazı boyutu ayarı.
+- Kontrast seçenekleri.
+- Ekran okuyucu desteği.
+- Klavye navigasyonu.
+- Erişilebilir butonlar.
+- Anlaşılır hata mesajları.
+- Kolay okunabilir içerik düzeni.
+- Arapça metinlerde RTL desteği.
+- Ekran okuyucular için uygun Arapça metin etiketleri.
+
+# BÖLÜM 24 — MOBİL FIRST TASARIM
+
+NÛRÂ'yı telefonlarda masaüstü sitesinin küçültülmüş hâli olarak tasarlama.
+
+Mobil deneyimi bağımsız bir ürün gibi ele al.
+
+Hedef: Kullanıcı NÛRÂ'yı telefonunda açtığında gerçek bir iOS veya Android uygulaması kullanıyormuş gibi hissetsin.
+
+## 24.1 Mobil ana sayfa
+
+- NÛRÂ logosu.
+- Profil ikonu.
+- Bildirim merkezi.
+- Kişiselleştirilmiş karşılama.
+- Günün ayeti.
+- Günün duası.
+- Günün hadisi.
+- Namaz vakitleri.
+- Sonraki namaza geri sayım.
+- Kaldığın yerden devam et.
+- Hızlı erişim menüsü.
+- Eğitim kategorileri.
+- Son görüntülenen içerikler.
+- Öğrenme ilerlemesi.
+
+## 24.2 Sabit alt navigasyon
+
+Mobil cihazlarda beş sekmeli sabit alt menü:
+
+1. Ana Sayfa.
+2. Öğren.
+3. Kur'an.
+4. İbadet.
+5. Profil.
+
+- Modern ikonlar.
+- Seçili sekme durumu.
+- Yumuşak geçiş animasyonları.
+- Tek elle kullanım.
+- iOS Safe Area uyumu.
+- İçerikle çakışmayan konum.
+
+## 24.3 Mobil Namaz Akademisi
+
+- Tam ekran ders görünümü.
+- Büyük eğitim görselleri.
+- Okunabilir açıklamalar.
+- Büyük ileri ve geri butonları.
+- Sabit ses kontrolü.
+- İlerleme çubuğu.
+- Arapça metin.
+- Türkçe okunuş.
+- Türkçe anlam.
+- Tek elle kullanılabilen kontroller.
+
+## 24.4 Mobil Kur'an okuyucu
+
+- Büyük Arapça yazı.
+- Ayarlanabilir yazı boyutu.
+- Ayarlanabilir satır aralığı.
+- Ayet işlem menüsü.
+- Meal açma ve kapatma.
+- Ayet dinleme.
+- Favoriler.
+- Son okunan ayeti kaydetme.
+- Tam ekran okuma.
+- Gece modu.
+
+## 24.5 Mobil dijital tesbih
+
+- Büyük dokunmatik sayaç.
+- Tek dokunuşla artırma.
+- Zikir seçimi.
+- Hedef sayısı.
+- Titreşim tercihi.
+- Sayaç sıfırlama onayı.
+- Kişisel zikir listesi.
+- Tam ekran kullanım.
+
+## 24.6 Mobil namaz vakitleri
+
+- Büyük geri sayım.
+- Sonraki namaz vakti.
+- Günlük vakit tablosu.
+- Şehir seçimi.
+- Kıble bulucuya erişim.
+- Namaz takvimi.
+- Bildirim ayarları.
+
+## 24.7 Mobil ekran standartları
+
+Şu genişliklerde test et:
+
+- 320 px.
+- 360 px.
+- 375 px.
+- 390 px.
+- 402 px.
+- 430 px.
+
+Ayrıca tablet ve masaüstü için ayrı tasarımlar geliştir.
+
+Kurallar:
+- Yatay taşma olmayacak.
+- Yazılar okunabilir olacak.
+- Dokunmatik alanlar yeterince büyük olacak.
+- Kartlar ekran genişliğine uyacak.
+- Arapça metinler bozulmayacak.
+- Gereksiz boşluklar olmayacak.
+- Animasyonlar performansı düşürmeyecek.
+
+## 24.8 PWA — UYGULAMA OLARAK YÜKLEME
+
+NÛRÂ'yı Progressive Web App olarak geliştir.
+
+- iPhone'da ana ekrana ekleme.
+- Android'de uygulama olarak yükleme.
+- Özel uygulama ikonu.
+- Açılış ekranı.
+- Desteklenen cihazlarda uygulama benzeri deneyim.
+- Çevrimdışı içerikler.
+- Web App Manifest.
+- Service Worker.
+- Offline cache.
+- Güncelleme yönetimi.
+
+iOS ve Android'in gerçek teknik sınırlamalarına uy. Desteklenmeyen özellikleri varmış gibi gösterme.
+
+## 24.9 iOS ve Android optimizasyonu
+
+**iOS:**
+- Safe Area.
+- iPhone ekran uyumu.
+- Alt navigasyonun sistem alanıyla çakışmaması.
+- Dokunmatik etkileşimler.
+- Ana ekrana ekleme deneyimi.
+
+**Android:**
+- Farklı ekran oranları.
+- Farklı çözünürlükler.
+- Geri navigasyonu.
+- PWA yükleme.
+- Dokunmatik kontroller.
+
+## 24.10 Mobil performans
+
+- Lazy loading.
+- Görsel optimizasyonu.
+- Kod bölme.
+- Gereksiz render işlemlerini azaltma.
+- Hafif animasyonlar.
+- Hızlı sayfa geçişleri.
+- Düşük internet hızlarında kullanılabilirlik.
+- Mobil veri tüketimini azaltma.
+
+## 24.11 Mobil testler
+
+Küçük iPhone, standart iPhone, büyük iPhone, küçük ve büyük Android ekranları ve tabletlerde test gerçekleştir.
+
+Ana navigasyon, alt navigasyon, Arapça metinler, ses oynatıcı, Namaz Akademisi, Kur'an ekranı, tesbih, formlar, bildirimler, PWA kurulumu ve çevrimdışı çalışmayı kontrol et.
+
+## 24.12 Mobil ve masaüstü ayrımı
+
+**Masaüstü:**
+- Geniş navigasyon.
+- Büyük içerik alanları.
+- Çok sütunlu düzenler.
+- Profesyonel dashboard.
+
+**Mobil:**
+- Özel alt navigasyon.
+- Tek sütunlu içerikler.
+- Mobil kartlar.
+- Tam ekran eğitim.
+- Dokunmatik kontroller.
+
+İki deneyim aynı marka kimliğini taşısın ancak ayrı ekran tasarımına sahip olsun.
+
+# BÖLÜM 25 — ÇEVRİMDIŞI KULLANIM VE SENKRONİZASYON
+
+Kullanıcı interneti olmadığında da önceden kaydettiği bazı içeriklere erişebilsin.
+
+- Kaydedilen dersler.
+- Dua metinleri.
+- Sure metinleri.
+- Kişisel notlar.
+- Favoriler.
+- İndirilen görseller.
+- İsteğe bağlı ses dosyaları.
+
+İnternet bağlantısı geldiğinde veriler güvenli şekilde senkronize edilsin.
+
+Çevrimdışı erişimin kapsamını kullanıcıya açıkça belirt.
+
+# BÖLÜM 26 — TASARIM SİSTEMİ VE MARKA KİMLİĞİ
+
+NÛRÂ'nın kendine özgü, premium ve tutarlı bir tasarımı olsun.
+
+## 26.1 Renk paleti
+
+- Zümrüt yeşili.
+- Koyu yeşil.
+- Sıcak krem.
+- Mat altın.
+- Dengeli nötr tonlar.
+
+Aşırı parlak beyaz ekranlardan kaçın.
+
+## 26.2 Tasarım yaklaşımı
+
+- Modern.
+- Premium.
+- Özgün.
+- Sade ama karakterli.
+- İslami geometrik desenlerden ilham alan detaylar.
+- Zarif animasyonlar.
+- Özgün ikonlar.
+- Kaliteli kartlar.
+- Rahat okunabilir tipografi.
+- Tutarlı boşluk ve hizalama sistemi.
+
+## 26.3 Tema seçenekleri
+
+- Açık tema.
+- Koyu tema.
+- Kullanıcının cihaz temasını takip etme.
+
+Kur'an okuma ekranında ayrıca rahat bir gece okuma modu sun.
+
+## 26.4 Kullanıcı deneyimi
+
+- Basit navigasyon.
+- Hızlı arama.
+- Kaldığın yerden devam et.
+- Favoriler.
+- Kişiselleştirilmiş ana sayfa.
+- Anlaşılır sayfa başlıkları.
+- Tutarlı butonlar.
+- Gerçek çalışan etkileşimler.
+
+Tasarım hazır şablon veya aceleyle oluşturulmuş yapay zekâ arayüzü gibi görünmemeli.
+
+# BÖLÜM 27 — BİLDİRİM SİSTEMİ
+
+Kullanıcının tercihine bağlı bildirim sistemi oluştur.
+
+- Namaz vakti bildirimleri.
+- Öğrenme hatırlatmaları.
+- Ezber tekrar hatırlatmaları.
+- Günün ayeti.
+- Günün duası.
+- Haftalık gelişim raporu.
+- Ramazan bildirimleri.
+
+Kullanıcı her bildirim türünü ayrı ayrı açıp kapatabilsin.
+
+İzin alınmadan bildirim gönderme. Bildirimlerin gerçekten desteklendiği platformlarda çalışmasını sağla.
+
+# BÖLÜM 28 — YÖNETİM PANELİ VE İÇERİK YÖNETİMİ
+
+Platformun içeriklerini yönetmek için güvenli bir yönetim paneli oluştur.
+
+Yönetici şunları yapabilsin:
+
+- Ders ekleme.
+- Ders düzenleme.
+- Ders silme.
+- Sure ve dua içeriklerini yönetme.
+- Ses dosyası ekleme.
+- Görsel ekleme.
+- Kaynak bilgisi ekleme.
+- İçerik doğrulama durumu belirleme.
+- İçeriği yayınlama veya taslağa alma.
+- Kullanıcı yönetimi.
+- Rol ve yetki yönetimi.
+- Gelişim istatistikleri.
+- İçerik kullanım istatistikleri.
+
+Dinî içerikler yayınlanmadan önce kontrol ve onay sürecinden geçsin.
+
+Normal kullanıcılar yönetim paneline erişemesin.
+
+# BÖLÜM 29 — GÜVENLİK VE GİZLİLİK
+
+- Güvenli kullanıcı kimlik doğrulama.
+- Yetkilendirme.
+- Güvenli veri saklama.
+- Girdi doğrulama.
+- API güvenliği.
+- Hata yönetimi.
+- Hassas kullanıcı verilerini koruma.
+- Yönetici yetkilerini sınırlama.
+- Güvenli oturum yönetimi.
+- Kullanıcı verilerini silme ve dışa aktarma imkânı.
+
+Gereksiz kişisel veri toplama.
+
+Konum, mikrofon ve bildirim izinlerini yalnızca ilgili özellik kullanılacağı zaman iste. Kullanıcıya neden gerektiğini açıkla.
+
+# BÖLÜM 30 — TEKNİK MİMARİ VE GELİŞTİRME
+
+Önce mevcut projeyi incele. Mevcut teknolojileri ve mimariyi öğrenmeden rastgele değişiklik yapma.
+
+Mevcut proje uygunsa onu geliştir. Değişiklik gerekiyorsa nedenini açıkla.
+
+Tercih edilebilecek teknolojiler:
+- Next.js.
+- TypeScript.
+- Tailwind CSS.
+- Supabase veya uygun bir veritabanı.
+- Güvenli kimlik doğrulama.
+- Modüler bileşen mimarisi.
+- PWA altyapısı.
+- Güvenilir API entegrasyonları.
+
+Bunları zorunlu olarak sıfırdan kurma. Öncelikle mevcut projenin ihtiyaçlarını ve kullanılan teknolojileri değerlendir.
+
+Teknik gereksinimler:
+- Modüler kod.
+- Tekrar kullanılabilir bileşenler.
+- Anlaşılır dosya yapısı.
+- Güvenli API kullanımı.
+- Veritabanı ilişkilerinin doğru kurulması.
+- Hata yönetimi.
+- Yüklenme durumları.
+- Boş içerik durumları.
+- Responsive tasarım.
+- SEO.
+- Performans optimizasyonu.
+- Test edilebilir mimari.
+
+# BÖLÜM 31 — VERİTABANI VE İÇERİK MODELİ
+
+İhtiyaçlara uygun veri modeli tasarla.
+
+Örnek veri alanları:
+
+- Users.
+- UserProfiles.
+- Lessons.
+- LessonCategories.
+- PrayerLessons.
+- PrayerSteps.
+- Duas.
+- DuaAudio.
+- Surahs.
+- Ayahs.
+- QuranTranslations.
+- QuranAudio.
+- Hadiths.
+- LearningProgress.
+- MemorizationProgress.
+- Favorites.
+- Notes.
+- Collections.
+- QuizQuestions.
+- QuizResults.
+- PrayerTimes.
+- Notifications.
+- ContentSources.
+- ContentApprovals.
+
+Bu tabloların tamamını gereksiz yere oluşturma. İhtiyaçlara göre ilişkileri ve alanları belirle.
+
+Kullanıcıya ait veriler sadece yetkili kullanıcı tarafından erişilebilir olsun.
+
+# BÖLÜM 32 — İÇERİK KALİTESİ VE DİNÎ GÜVENİLİRLİK
+
+Bu proje için en önemli konulardan biri dinî doğruluktur.
+
+- Kur'an metinleri güvenilir kaynaktan alınmalı.
+- Meallerin kaynakları belirtilmeli.
+- Hadisler doğrulanmalı.
+- Hadislerin sıhhat dereceleri uydurulmamalı.
+- Dua metinleri kontrol edilmeli.
+- Namaz uygulamaları uzman incelemesinden geçirilmeli.
+- Mezhep farklılıkları dikkate alınmalı.
+- Tarihî bilgiler kaynaklandırılmalı.
+- Ses kayıtlarının lisansları kontrol edilmeli.
+- Görsellerin kullanım hakları kontrol edilmeli.
+
+Doğrulanmamış içerikleri kesin bilgi olarak yayınlama.
+
+İçerik kaynağı bilinmiyorsa bunu açıkça belirt.
+
+# BÖLÜM 33 — TEST, HATA KONTROLÜ VE KALİTE GÜVENCESİ
+
+Projeyi sadece görsel olarak tamamlanmış kabul etme.
+
+Her özellik için gerçek işlev testi yap.
+
+Kontrol edilecekler:
+
+- Kullanıcı kaydı.
+- Giriş ve çıkış.
+- Şifre işlemleri.
+- Ana sayfa.
+- Navigasyon.
+- Namaz Akademisi.
+- Namaz hareketleri.
+- Dua sesleri.
+- Kur'an okuyucu.
+- Tecvid Akademisi.
+- Abdest eğitimi.
+- Namaz vakitleri.
+- Kıble bulucu.
+- Hadis merkezi.
+- Arama.
+- Favoriler.
+- Notlar.
+- Öğrenme ilerlemesi.
+- Testler.
+- Bildirimler.
+- Yönetim paneli.
+- Mobil görünüm.
+- PWA.
+- Çevrimdışı kullanım.
+
+Bütün butonları, bağlantıları, formları ve etkileşimleri kontrol et.
+
+Çalışmayan özellikleri tamamlanmış gibi gösterme.
+
+# BÖLÜM 34 — GELİŞTİRME PLANI VE UYGULAMA STRATEJİSİ
+
+Bütün sistemi tek seferde kontrolsüz biçimde geliştirmeye çalışma.
+
+Aşamalar hâlinde ilerle:
+
+**Aşama 1 — Proje analizi**
+- Mevcut kodu incele.
+- Teknolojileri belirle.
+- Eksikleri tespit et.
+- Geliştirme planı oluştur.
+
+**Aşama 2 — Temel platform**
+- Tasarım sistemi.
+- Navigasyon.
+- Ana sayfa.
+- Kullanıcı sistemi.
+- Veritabanı.
+
+**Aşama 3 — Temel ibadet özellikleri**
+- Namaz Akademisi.
+- Namaz hareketleri.
+- Dualar.
+- Sesli okunuş.
+- Abdest.
+- Kur'an okuyucu.
+
+**Aşama 4 — Eğitim özellikleri**
+- Tecvid.
+- Arapça.
+- Ezberleme.
+- İslam Akademisi.
+- Hadis Merkezi.
+- Testler.
+
+**Aşama 5 — Kişisel deneyim**
+- Kullanıcı paneli.
+- İlerleme takibi.
+- Notlar.
+- Favoriler.
+- Bildirimler.
+- Kişiselleştirme.
+
+**Aşama 6 — Mobil ve PWA**
+- Mobil ana sayfa.
+- Alt navigasyon.
+- Mobil eğitim ekranları.
+- PWA kurulumu.
+- Çevrimdışı özellikler.
+
+**Aşama 7 — Gelişmiş özellikler**
+- Yapay zekâ asistanı.
+- İslam tarihi haritası.
+- İslam mimarisi.
+- Dijital kütüphane.
+- Ramazan merkezi.
+
+**Aşama 8 — Test ve yayın hazırlığı**
+- Hata kontrolü.
+- Performans.
+- Güvenlik.
+- Mobil testler.
+- İçerik doğrulama.
+- Yayın hazırlığı.
+
+Öncelik sırasını mevcut projenin durumuna göre düzenleyebilirsin.
+
+# BÖLÜM 35 — YAPAY ZEKÂ İÇİN ÇALIŞMA TALİMATLARI
+
+Bu talimatlara kesinlikle uy:
+
+1. İlk olarak mevcut projeyi detaylı şekilde analiz et.
+2. Projeyi görmeden bütün dosyaları değiştirme.
+3. Mevcut çalışan özellikleri bozma.
+4. Mevcut tasarım kimliğini koruyarak geliştir.
+5. Yeni özellikleri mevcut sisteme entegre et.
+6. Sadece görsel tasarım oluşturup işlevleri boş bırakma.
+7. Her butonun ve etkileşimin gerçekten çalışmasını sağla.
+8. Sahte veriyle gerçek özellik varmış gibi davranma.
+9. Gerekli API veya veri kaynağı yoksa bunu belirt.
+10. Eksik ses dosyaları ve içerikleri açıkça belirt.
+11. Dinî içeriklerde kaynak doğrulaması yap.
+12. Mobil ve masaüstü tasarımlarını ayrı ayrı optimize et.
+13. Gereksiz kod tekrarlarından kaçın.
+14. Hataları tespit et ve düzelt.
+15. Her aşamanın sonunda yapılan değişiklikleri ve test sonuçlarını açıkla.
+16. Çalışan özellikleri koru.
+17. Mevcut verileri ve kullanıcı hesaplarını riske atacak işlemler yapma.
+18. Büyük değişikliklerden önce güvenli yedekleme veya sürüm kontrolü öner.
+19. Eksik bilgileri uydurmak yerine sor veya açıkça belirt.
+20. Gerçekten tamamlanmamış bir özelliği tamamlandı olarak bildirme.
+
+**SON HEDEF:**
+
+NÛRÂ; namazı sıfırdan öğreten, her namaz hareketini görsellerle açıklayan, hangi harekette hangi duanın okunacağını gösteren, duaları Arapça metin, Türkçe okunuş, anlam ve sesli anlatımla öğreten; Kur'an okumayı, dinlemeyi ve öğrenmeyi sağlayan; tecvid, Arapça, İslam tarihi ve dinî eğitim alanlarında kapsamlı içerik sunan; kullanıcıların kişisel gelişimini takip edebildiği, güvenilir ve modern bir platform olmalıdır.
+
+Masaüstünde profesyonel bir web platformu, telefonda ise gerçek bir mobil uygulama hissi veren premium bir deneyim sunmalıdır.
+
+**En önemli üç öncelik:**
+1. Dinî bilgilerin ve içeriklerin doğruluğu.
+2. Gerçekten çalışan, kapsamlı eğitim özellikleri.
+3. Kaliteli, özgün ve mobil öncelikli kullanıcı deneyimi.
+
+Şimdi önce mevcut projeyi analiz et, ardından geliştirme planını çıkar ve aşama aşama uygulamaya başla.

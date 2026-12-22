@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="108" fill="#0f5c4a"/>
+  <rect x="28" y="28" width="456" height="456" rx="84" stroke="#d4ae60" stroke-width="6" stroke-opacity="0.45"/>
+  <!-- Eight-pointed star (Rub el Hizb) -->
+  <g transform="translate(256 256)">
+    <rect x="-112" y="-112" width="224" height="224" rx="12" stroke="#d4ae60" stroke-width="14" fill="#146b56" fill-opacity="0.6"/>
+    <rect x="-112" y="-112" width="224" height="224" rx="12" transform="rotate(45)" stroke="#f5f3ee" stroke-width="10" fill="none" stroke-opacity="0.9"/>
+    <path d="M18 -56 C-18 -56 -48 -28 -48 8 C-48 44 -18 72 18 72 C34 72 48 66 58 56 C38 62 12 52 2 30 C-10 4 0 -30 26 -44 C36 -50 48 -52 58 -48 C48 -54 34 -56 18 -56 Z" fill="#f5f3ee"/>
+    <circle cx="38" cy="-22" r="9" fill="#d4ae60"/>
+  </g>
+</svg>
